@@ -2,7 +2,7 @@ build==1.6.1
 certifi==2026.11.20
 charset-normalizer==3.5.3
 coverage==7.18.0
-idna==3.20
+idna==3.21
 iniconfig==2.3.1
 -e git+https://github.com/codewithevilxd/OtoWall@478feaf2c59d30456469a12992cb36cf2deaee15#egg=otowall
 packaging==26.4
