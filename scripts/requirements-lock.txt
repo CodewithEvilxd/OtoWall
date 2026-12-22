@@ -15,4 +15,4 @@ redis==8.2.0
 requests==2.34.2
 ruff==0.17.6
 spotipy==2.26.0
-urllib3==2.8.0
+urllib3==2.8.1
